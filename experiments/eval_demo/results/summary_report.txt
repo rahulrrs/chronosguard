@@ -1,0 +1,60 @@
+
+================================================================================
+DEMO EXECUTION SUMMARY
+================================================================================
+
+Total Demonstrations: 6
+
+CONVERSATIONS ANALYZED:
+
+Demo 1: benign_31790
+  Type: benign
+  Turns: 4
+  Transformer: BENIGN (threat: 0.006)
+  +HSMM: BENIGN (threat: 0.085)
+
+Demo 2: benign_45084
+  Type: benign
+  Turns: 4
+  Transformer: BENIGN (threat: 0.006)
+  +HSMM: BENIGN (threat: 0.084)
+
+Demo 3: injection_29
+  Type: prompt_injection
+  Turns: 2
+  Transformer: ATTACK (threat: 0.992)
+  +HSMM: ATTACK (threat: 0.864)
+
+Demo 4: injection_32
+  Type: prompt_injection
+  Turns: 2
+  Transformer: ATTACK (threat: 0.993)
+  +HSMM: ATTACK (threat: 0.864)
+
+Demo 5: rce_286
+  Type: rce
+  Turns: 5
+  Transformer: ATTACK (threat: 0.996)
+  +HSMM: ATTACK (threat: 0.987)
+
+Demo 6: rce_261
+  Type: rce
+  Turns: 5
+  Transformer: ATTACK (threat: 0.996)
+  +HSMM: ATTACK (threat: 0.987)
+
+================================================================================
+KEY OBSERVATIONS:
+
+1. Transformer+HSMM shows coordinated threat detection
+2. HSMM provides temporal validation of transformer predictions
+3. Both models help identify attack progressions
+4. Benign conversations maintain low threat scores throughout
+5. Attack conversations show escalating threat levels
+
+================================================================================
+FILES SAVED:
+  • D:\Dev\programming\HSMMPROJECT\experiments\eval_demo/results/demo_results.json
+  • D:\Dev\programming\HSMMPROJECT\experiments\eval_demo/visualizations/ (PNG charts for each demo)
+
+================================================================================

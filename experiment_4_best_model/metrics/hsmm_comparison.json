@@ -1,0 +1,7 @@
+{
+  "transformer_accuracy": 0.9833333333333333,
+  "hsmm_accuracy": 0.985,
+  "improvement": 0.0016666666666667052,
+  "conversations_tested": 2400,
+  "metric": "conversation-level (binary: benign vs attack)"
+}
